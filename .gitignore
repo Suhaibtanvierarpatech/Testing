@@ -1,0 +1,46 @@
+# Environment variables / secrets
+.env
+
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyc
+*.pyo
+*.pyd
+
+# Runtime folders
+bin/
+logs/
+Logs/
+chats/
+
+# Logs
+*.log
+
+# IDE settings
+.vscode/
+.idea/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Build / dist
+dist/
+build/
+target/
+
+# Node artifacts if ever added
+node_modules/
+
+# Misc compiled/application files
+*.class
+*.jar
+*.war
+*.exe
+*.app
